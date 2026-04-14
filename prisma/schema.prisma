@@ -1,0 +1,201 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Authentication
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  password      String
+  name          String?
+  role          String    @default("user") // "admin" or "user"
+  phone         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  bookings      Booking[]
+}
+
+model PasswordReset {
+  id        String   @id @default(cuid())
+  email     String
+  token     String   @unique
+  expiresAt DateTime
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+// Hotels
+model Hotel {
+  id            Int       @id @default(autoincrement())
+  slug          String    @unique
+  name          String
+  image         String
+  gallery       Json      @default("[]")
+  rating        Float
+  reviews       Review[]
+  location      String
+  address       String
+  stars         Int
+  amenities     Json      @default("[]")
+  price         Int
+  priceDisplay  String    @default("")
+  description   String
+  highlights    Json      @default("[]")
+  rooms         Room[]
+  checkIn       String
+  checkOut      String
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+// Cruises
+model Cruise {
+  id            Int       @id @default(autoincrement())
+  slug          String    @unique
+  name          String
+  image         String
+  gallery       Json      @default("[]")
+  rating        Float
+  reviews       Review[]
+  location      String
+  launchYear    Int
+  hullType      String    @default("")
+  cabins        Int
+  stars         Int       @default(5)
+  amenities     Json      @default("[]")
+  price         Int
+  priceDisplay  String    @default("")
+  description   String
+  highlights    Json      @default("[]")
+  itinerary     Json      @default("[]")
+  rooms         Room[]
+  operator      String
+  route         String
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+// Rooms (shared between Hotels and Cruises)
+model Room {
+  id            Int       @id @default(autoincrement())
+  name          String
+  image         String
+  size          String
+  maxGuests     Int
+  price         Int
+  priceDisplay  String
+  features      Json      @default("[]")
+  hotelId       Int?
+  hotel         Hotel?    @relation(fields: [hotelId], references: [id], onDelete: Cascade)
+  cruiseId      Int?
+  cruise        Cruise?   @relation(fields: [cruiseId], references: [id], onDelete: Cascade)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+// Reviews
+model Review {
+  id            Int       @id @default(autoincrement())
+  author        String
+  content       String
+  date          String
+  rating        Int
+  hotelId       Int?
+  hotel         Hotel?    @relation(fields: [hotelId], references: [id], onDelete: Cascade)
+  cruiseId      Int?
+  cruise        Cruise?   @relation(fields: [cruiseId], references: [id], onDelete: Cascade)
+  createdAt     DateTime  @default(now())
+}
+
+// Blog Posts
+model BlogPost {
+  id            Int       @id @default(autoincrement())
+  slug          String    @unique
+  title         String
+  excerpt       String
+  content       Json      @default("[]")
+  image         String
+  gallery       Json      @default("[]")
+  category      String
+  date          String
+  author        String
+  readTime      String
+  tags          Json      @default("[]")
+  relatedSlugs  Json      @default("[]")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+// Bookings
+model Booking {
+  id              Int       @id @default(autoincrement())
+  type            String    // "hotel" or "cruise"
+  serviceId       Int
+  serviceName     String
+  serviceSlug     String
+  roomName        String
+  customerId      String?
+  customer        User?     @relation(fields: [customerId], references: [id], onDelete: SetNull)
+  customerName    String
+  customerEmail   String
+  customerPhone   String
+  checkIn         String
+  checkOut        String
+  guests          Int
+  totalPrice      Int
+  totalPriceDisplay String
+  notes           String    @default("")
+  status          String    @default("pending") // pending, confirmed, cancelled, completed
+  // Payment fields
+  paymentMethod   String    @default("") // bank_transfer, momo, vnpay, cash
+  paymentStatus   String    @default("unpaid") // unpaid, pending, paid, failed
+  paymentRef      String    @default("") // transaction reference from payment gateway
+  paidAt          DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+}
+
+// Contact Form Submissions
+model Contact {
+  id            Int       @id @default(autoincrement())
+  name          String
+  email         String
+  phone         String
+  subject       String
+  message       String
+  status        String    @default("new") // new, read, resolved
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+// Admin Audit Log — who did what and when.
+//
+// Captures every mutating admin action (create / update / delete) for
+// compliance and incident forensics. Intentionally NOT a foreign key to
+// User: `adminId` + `adminEmail` are denormalized copies so log rows stay
+// readable even if the admin account is purged later. `before`/`after`
+// capture state snapshots for diffing in the admin UI.
+model AdminLog {
+  id          String   @id @default(cuid())
+  adminId     String   // User.id at write time — snapshot, not a live FK
+  adminEmail  String
+  action      String   // "create" | "update" | "delete"
+  resource    String   // "hotel" | "cruise" | "blog" | "booking" | "contact"
+  resourceId  String   // affected row ID (stringified — resources use Int or cuid)
+  before      Json?    // full state before the change (update/delete)
+  after       Json?    // full state after the change (create/update)
+  ip          String?
+  createdAt   DateTime @default(now())
+
+  @@index([adminId, createdAt])
+  @@index([resource, resourceId])
+  @@index([createdAt])
+}

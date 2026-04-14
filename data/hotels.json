@@ -1,0 +1,495 @@
+[
+  {
+    "id": 1,
+    "slug": "crowne-plaza-ha-long",
+    "name": "Crowne Plaza Ha Long",
+    "image": "/images/hotels/crowne-plaza.webp",
+    "gallery": [
+      "/images/hotels/crowne-plaza.webp",
+      "/images/destinations/ha-long.webp"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "author": "Nguyễn Văn An",
+        "content": "Khách sạn rất đẹp, view Vịnh Hạ Long tuyệt vời. Nhân viên phục vụ chuyên nghiệp.",
+        "date": "10/01/2026",
+        "rating": 5
+      },
+      {
+        "author": "Trần Thị Bình",
+        "content": "Phòng rộng, sạch sẽ. Bể bơi vô cực rất đẹp. Sẽ quay lại lần sau.",
+        "date": "15/02/2026",
+        "rating": 5
+      },
+      {
+        "author": "Lê Hoàng Nam",
+        "content": "Buffet sáng phong phú, đa dạng. Vị trí đắc địa ngay trung tâm Hạ Long.",
+        "date": "20/02/2026",
+        "rating": 4
+      }
+    ],
+    "location": "Hạ Long, Quảng Ninh",
+    "address": "Số 1 đường Hạ Long, TP. Hạ Long, Quảng Ninh",
+    "stars": 5,
+    "amenities": [
+      "Bể bơi vô cực",
+      "Spa & Wellness",
+      "Phòng gym",
+      "Nhà hàng",
+      "Quầy bar",
+      "Wi-Fi miễn phí",
+      "Bãi đỗ xe",
+      "Phòng họp",
+      "Dịch vụ giặt ủi",
+      "Lễ tân 24/7"
+    ],
+    "price": 1200000,
+    "priceDisplay": "1.200.000",
+    "description": "Crowne Plaza Ha Long là khách sạn 5 sao quốc tế đầu tiên tại Hạ Long, tọa lạc ngay trung tâm thành phố với tầm nhìn panorama ra Vịnh Hạ Long. Khách sạn sở hữu bể bơi vô cực ngoài trời, trung tâm spa cao cấp và nhà hàng buffet quốc tế.",
+    "highlights": [
+      "Khách sạn 5 sao quốc tế đầu tiên tại Hạ Long",
+      "Bể bơi vô cực view Vịnh Hạ Long",
+      "Trung tâm Spa & Wellness đẳng cấp",
+      "Nhà hàng buffet quốc tế đa dạng"
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe City View",
+        "image": "/images/hotels/crowne-plaza.webp",
+        "size": "32m²",
+        "maxGuests": 2,
+        "price": 1200000,
+        "priceDisplay": "1.200.000",
+        "features": [
+          "View thành phố",
+          "King bed",
+          "Wi-Fi",
+          "Minibar"
+        ]
+      },
+      {
+        "name": "Phòng Premium Bay View",
+        "image": "/images/destinations/ha-long.webp",
+        "size": "38m²",
+        "maxGuests": 2,
+        "price": 1800000,
+        "priceDisplay": "1.800.000",
+        "features": [
+          "View Vịnh Hạ Long",
+          "King bed",
+          "Bồn tắm",
+          "Ban công"
+        ]
+      },
+      {
+        "name": "Phòng Suite Executive",
+        "image": "/images/hotels/crowne-plaza.webp",
+        "size": "52m²",
+        "maxGuests": 3,
+        "price": 3200000,
+        "priceDisplay": "3.200.000",
+        "features": [
+          "View panorama",
+          "Phòng khách riêng",
+          "Jacuzzi",
+          "Butler service"
+        ]
+      }
+    ],
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  },
+  {
+    "id": 2,
+    "slug": "angsana-quy-nhon",
+    "name": "Angsana Hotel Quy Nhon",
+    "image": "/images/hotels/angsana.webp",
+    "gallery": [
+      "/images/hotels/angsana.webp"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "author": "Phạm Minh Đức",
+        "content": "Resort đẹp, bãi biển riêng rất sạch. Đồ ăn ngon, đặc biệt là hải sản.",
+        "date": "05/01/2026",
+        "rating": 5
+      },
+      {
+        "author": "Hoàng Thị Lan",
+        "content": "Spa ở đây rất chuyên nghiệp. View biển tuyệt đẹp từ phòng.",
+        "date": "12/02/2026",
+        "rating": 5
+      }
+    ],
+    "location": "Quy Nhơn, Bình Định",
+    "address": "Bãi Dai Area, Ghenh Rang, Quy Nhon, Binh Dinh",
+    "stars": 4,
+    "amenities": [
+      "Bãi biển riêng",
+      "Spa",
+      "Bể bơi ngoài trời",
+      "Nhà hàng",
+      "Phòng gym",
+      "Wi-Fi miễn phí",
+      "Dịch vụ phòng 24/7",
+      "Kids club"
+    ],
+    "price": 1350000,
+    "priceDisplay": "1.350.000",
+    "description": "Angsana Quy Nhon là resort biển sang trọng nằm dọc bờ biển tuyệt đẹp của Quy Nhơn. Với kiến trúc hòa mình vào thiên nhiên, resort mang đến trải nghiệm nghỉ dưỡng đẳng cấp bên bãi biển riêng.",
+    "highlights": [
+      "Bãi biển riêng cát trắng mịn",
+      "Spa chuyên nghiệp với liệu pháp truyền thống",
+      "Kiến trúc hòa mình vào thiên nhiên",
+      "Kids club cho gia đình có trẻ nhỏ"
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe Garden",
+        "image": "/images/hotels/angsana.webp",
+        "size": "45m²",
+        "maxGuests": 2,
+        "price": 1350000,
+        "priceDisplay": "1.350.000",
+        "features": [
+          "View vườn",
+          "King bed",
+          "Ban công",
+          "Minibar"
+        ]
+      },
+      {
+        "name": "Phòng Premier Sea View",
+        "image": "/images/hotels/angsana.webp",
+        "size": "50m²",
+        "maxGuests": 2,
+        "price": 2100000,
+        "priceDisplay": "2.100.000",
+        "features": [
+          "View biển trực diện",
+          "Bồn tắm",
+          "Ban công rộng"
+        ]
+      }
+    ],
+    "checkIn": "15:00",
+    "checkOut": "11:00"
+  },
+  {
+    "id": 3,
+    "slug": "grand-tourane-da-nang",
+    "name": "Grand Tourane Hotel Da Nang",
+    "image": "/images/hotels/grand-tourane.webp",
+    "gallery": [
+      "/images/hotels/grand-tourane.webp",
+      "/images/destinations/da-nang.webp"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "author": "Võ Thành Long",
+        "content": "Vị trí trung tâm, gần biển Mỹ Khê. Phòng sạch đẹp, giá hợp lý.",
+        "date": "01/02/2026",
+        "rating": 4
+      },
+      {
+        "author": "Đặng Thu Hà",
+        "content": "Bể bơi rooftop tuyệt đẹp. Nhân viên rất thân thiện và nhiệt tình.",
+        "date": "15/02/2026",
+        "rating": 5
+      }
+    ],
+    "location": "Đà Nẵng",
+    "address": "252 Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng",
+    "stars": 4,
+    "amenities": [
+      "Bể bơi rooftop",
+      "Nhà hàng",
+      "Spa",
+      "Phòng gym",
+      "Wi-Fi miễn phí",
+      "Bãi đỗ xe",
+      "Dịch vụ đưa đón sân bay"
+    ],
+    "price": 1050000,
+    "priceDisplay": "1.050.000",
+    "description": "Grand Tourane Hotel tọa lạc trên đường Võ Nguyên Giáp nổi tiếng, chỉ cách bãi biển Mỹ Khê vài bước chân. Khách sạn nổi bật với bể bơi rooftop view biển 360° và nhà hàng hải sản tươi sống.",
+    "highlights": [
+      "Bể bơi rooftop view biển 360°",
+      "Chỉ vài bước chân đến biển Mỹ Khê",
+      "Nhà hàng hải sản tươi sống",
+      "Dịch vụ đưa đón sân bay miễn phí"
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Superior",
+        "image": "/images/hotels/grand-tourane.webp",
+        "size": "28m²",
+        "maxGuests": 2,
+        "price": 1050000,
+        "priceDisplay": "1.050.000",
+        "features": [
+          "View thành phố",
+          "Twin/King bed",
+          "Wi-Fi"
+        ]
+      },
+      {
+        "name": "Phòng Deluxe Ocean View",
+        "image": "/images/destinations/da-nang.webp",
+        "size": "35m²",
+        "maxGuests": 2,
+        "price": 1500000,
+        "priceDisplay": "1.500.000",
+        "features": [
+          "View biển",
+          "King bed",
+          "Ban công",
+          "Bồn tắm"
+        ]
+      }
+    ],
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  },
+  {
+    "id": 4,
+    "slug": "marriott-nha-trang",
+    "name": "Nha Trang Marriott Resort & Spa",
+    "image": "/images/hotels/marriott-nha-trang.webp",
+    "gallery": [
+      "/images/hotels/marriott-nha-trang.webp",
+      "/images/destinations/nha-trang.webp"
+    ],
+    "rating": 4.9,
+    "reviews": [
+      {
+        "author": "Nguyễn Quốc Huy",
+        "content": "Resort 5 sao đúng chuẩn Marriott. Bãi biển riêng tuyệt đẹp.",
+        "date": "20/01/2026",
+        "rating": 5
+      },
+      {
+        "author": "Trần Thị Mai Anh",
+        "content": "Phòng rộng, view biển đẹp. Spa rất tuyệt. Sẽ quay lại!",
+        "date": "10/03/2026",
+        "rating": 5
+      }
+    ],
+    "location": "Nha Trang, Khánh Hoà",
+    "address": "Hòn Tre Island, Vĩnh Nguyên, Nha Trang",
+    "stars": 5,
+    "amenities": [
+      "Bãi biển riêng",
+      "3 bể bơi",
+      "Spa đẳng cấp",
+      "4 nhà hàng",
+      "Quầy bar bãi biển",
+      "Phòng gym",
+      "Kids club",
+      "Sân tennis",
+      "Wi-Fi miễn phí"
+    ],
+    "price": 2950000,
+    "priceDisplay": "2.950.000",
+    "description": "Nha Trang Marriott Resort & Spa là resort 5 sao nằm trên đảo Hòn Tre xinh đẹp. Với 3 bể bơi, 4 nhà hàng, spa đẳng cấp quốc tế và bãi biển riêng cát trắng mịn, đây là điểm đến hoàn hảo cho kỳ nghỉ dưỡng đẳng cấp.",
+    "highlights": [
+      "Resort trên đảo Hòn Tre xinh đẹp",
+      "3 bể bơi và bãi biển riêng cát trắng",
+      "Spa đẳng cấp quốc tế",
+      "4 nhà hàng với ẩm thực đa dạng"
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe Garden View",
+        "image": "/images/hotels/marriott-nha-trang.webp",
+        "size": "42m²",
+        "maxGuests": 2,
+        "price": 2950000,
+        "priceDisplay": "2.950.000",
+        "features": [
+          "View vườn nhiệt đới",
+          "King bed",
+          "Bồn tắm",
+          "Minibar"
+        ]
+      },
+      {
+        "name": "Phòng Premium Ocean View",
+        "image": "/images/destinations/nha-trang.webp",
+        "size": "48m²",
+        "maxGuests": 2,
+        "price": 4200000,
+        "priceDisplay": "4.200.000",
+        "features": [
+          "View biển trực diện",
+          "Ban công rộng",
+          "Jacuzzi",
+          "Butler service"
+        ]
+      }
+    ],
+    "checkIn": "15:00",
+    "checkOut": "12:00"
+  },
+  {
+    "id": 5,
+    "slug": "sol-melia-phu-quoc",
+    "name": "Sol by Meliá Phú Quốc",
+    "image": "/images/hotels/sol-melia.webp",
+    "gallery": [
+      "/images/hotels/sol-melia.webp",
+      "/images/destinations/phu-quoc.webp"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "author": "Lê Văn Tùng",
+        "content": "Resort đẹp, bãi biển Bãi Trường tuyệt vời. Rất phù hợp cho gia đình.",
+        "date": "05/02/2026",
+        "rating": 5
+      },
+      {
+        "author": "Phạm Thu Hương",
+        "content": "Bể bơi rất đẹp, đồ ăn ngon. Giá hợp lý cho resort 5 sao.",
+        "date": "28/02/2026",
+        "rating": 4
+      }
+    ],
+    "location": "Phú Quốc, Kiên Giang",
+    "address": "Bãi Trường, Dương Tơ, Phú Quốc, Kiên Giang",
+    "stars": 5,
+    "amenities": [
+      "Bãi biển riêng",
+      "Bể bơi lớn",
+      "Spa",
+      "Nhà hàng",
+      "Quầy bar",
+      "Kids club",
+      "Phòng gym",
+      "Wi-Fi miễn phí"
+    ],
+    "price": 2250000,
+    "priceDisplay": "2.250.000",
+    "description": "Sol by Meliá Phú Quốc nằm dọc bãi biển Bãi Trường tuyệt đẹp, mang đến trải nghiệm nghỉ dưỡng nhiệt đới đúng chuẩn Tây Ban Nha. Bể bơi lớn, nhà hàng phong cách địa trung hải và dịch vụ đẳng cấp Meliá.",
+    "highlights": [
+      "Bãi biển Bãi Trường tuyệt đẹp",
+      "Phong cách nghỉ dưỡng Tây Ban Nha",
+      "Bể bơi lớn view biển",
+      "Kids club cho trẻ em"
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Meliá Garden",
+        "image": "/images/hotels/sol-melia.webp",
+        "size": "36m²",
+        "maxGuests": 2,
+        "price": 2250000,
+        "priceDisplay": "2.250.000",
+        "features": [
+          "View vườn",
+          "King bed",
+          "Ban công",
+          "Wi-Fi"
+        ]
+      },
+      {
+        "name": "Phòng Premium Beach Front",
+        "image": "/images/destinations/phu-quoc.webp",
+        "size": "42m²",
+        "maxGuests": 3,
+        "price": 3500000,
+        "priceDisplay": "3.500.000",
+        "features": [
+          "View biển trực diện",
+          "Ban công rộng",
+          "Bồn tắm",
+          "Minibar"
+        ]
+      }
+    ],
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  },
+  {
+    "id": 6,
+    "slug": "melia-vinpearl-phu-quoc",
+    "name": "Meliá Vinpearl Phú Quốc",
+    "image": "/images/hotels/melia-vinpearl.webp",
+    "gallery": [
+      "/images/hotels/melia-vinpearl.webp",
+      "/images/destinations/phu-quoc.webp"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "author": "Đỗ Quang Minh",
+        "content": "Resort Vinpearl kết hợp Meliá rất đẹp. Gần Vinwonders, tiện cho gia đình.",
+        "date": "10/01/2026",
+        "rating": 5
+      },
+      {
+        "author": "Bùi Thị Ngọc",
+        "content": "Phòng rộng, dịch vụ tốt. Bãi biển đẹp, nước trong xanh.",
+        "date": "22/02/2026",
+        "rating": 4
+      }
+    ],
+    "location": "Phú Quốc, Kiên Giang",
+    "address": "Bãi Dài, Gành Dầu, Phú Quốc, Kiên Giang",
+    "stars": 5,
+    "amenities": [
+      "Bãi biển riêng",
+      "Bể bơi",
+      "Spa",
+      "3 nhà hàng",
+      "Gần Vinwonders",
+      "Kids club",
+      "Phòng gym",
+      "Sân golf gần đó"
+    ],
+    "price": 1250000,
+    "priceDisplay": "1.250.000",
+    "description": "Meliá Vinpearl Phú Quốc kết hợp đẳng cấp Meliá và hệ sinh thái Vinpearl, tọa lạc tại Bãi Dài — một trong những bãi biển đẹp nhất Phú Quốc. Gần Vinwonders, Safari và sân golf.",
+    "highlights": [
+      "Đẳng cấp Meliá kết hợp hệ sinh thái Vinpearl",
+      "Bãi Dài — bãi biển đẹp nhất Phú Quốc",
+      "Gần Vinwonders, Safari",
+      "3 nhà hàng phong cách quốc tế"
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe",
+        "image": "/images/hotels/melia-vinpearl.webp",
+        "size": "34m²",
+        "maxGuests": 2,
+        "price": 1250000,
+        "priceDisplay": "1.250.000",
+        "features": [
+          "View vườn/biển",
+          "King bed",
+          "Wi-Fi",
+          "Minibar"
+        ]
+      },
+      {
+        "name": "Phòng Family Suite",
+        "image": "/images/destinations/phu-quoc.webp",
+        "size": "56m²",
+        "maxGuests": 4,
+        "price": 2800000,
+        "priceDisplay": "2.800.000",
+        "features": [
+          "2 phòng ngủ",
+          "Phòng khách",
+          "Ban công",
+          "Kids amenities"
+        ]
+      }
+    ],
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  }
+]

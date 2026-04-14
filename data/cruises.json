@@ -1,0 +1,521 @@
+[
+  {
+    "id": 2,
+    "slug": "indochine-cruise",
+    "name": "Du thuyền Indochine",
+    "image": "/images/cruises/indochine.webp",
+    "gallery": [
+      "/images/cruises/indochine-1.webp",
+      "/images/cruises/indochine-2.webp",
+      "/images/cruises/indochine-3.webp",
+      "/images/cruises/indochine-4.webp",
+      "/images/cruises/indochine.webp"
+    ],
+    "rating": 5,
+    "reviews": [
+      {
+        "author": "Nguyen Trúc Quynh",
+        "content": "Dịch vụ tốt, đồ ăn ngon. Mình rất hài lòng, sẽ còn quay lại trải nghiệm các du thuyền khác nữa của Mixi Vivu.",
+        "date": "09/05/2024",
+        "rating": 5
+      },
+      {
+        "author": "Vũ Thị Thu Lệ",
+        "content": "Dịch vụ siêu tốt. Bạn tư vấn viên tên Thư siêu nhiệt tình hỗ trợ.",
+        "date": "09/05/2024",
+        "rating": 5
+      },
+      {
+        "author": "Le Anh Chi",
+        "content": "Lần đầu 2 con tôi được chèo kayak và tham quan hang động tại Hạ Long. Chuyến nghỉ hè rất vui của 2 cháu.",
+        "date": "05/09/2024",
+        "rating": 5
+      },
+      {
+        "author": "Hoàng Thanh Tùng",
+        "content": "Dịch vụ rất tốt. Được bạn Thư bên Mixi Vivu tư vấn nhiệt tình hỗ trợ. Cảm thấy đáng đồng tiền bỏ ra.",
+        "date": "05/09/2024",
+        "rating": 5
+      }
+    ],
+    "location": "Vịnh Hạ Long",
+    "launchYear": 2019,
+    "hullType": "Tàu vỏ Kim loại",
+    "cabins": 43,
+    "stars": 5,
+    "amenities": [
+      "Bao gồm tất cả các bữa ăn",
+      "Giáp biển",
+      "Quầy bar",
+      "Lễ tân 24 giờ",
+      "Nhà hàng"
+    ],
+    "price": 4125000,
+    "priceDisplay": "4,125,000",
+    "description": "Là một trong những du thuyền 5 sao mới và sang trọng nhất cho khách thăm quan Vịnh Lan Hạ. Du thuyền Indochine được trang bị hai nhà hàng, quầy bar, sundeck rộng rãi và cabin sang trọng. Tất cả các cabins được thiết kế phù hợp với tiêu chuẩn quốc tế, làm nổi bật trang trí bằng gỗ, với cửa sổ lớn.",
+    "highlights": [
+      "Du thuyền 5 sao mới và sang trọng nhất Vịnh Lan Hạ",
+      "Hai nhà hàng, quầy bar và sundeck rộng rãi",
+      "Cabins trang trí bằng gỗ theo tiêu chuẩn quốc tế",
+      "Quầy bar với rượu vang hảo hạng tuyển chọn từ khắp thế giới"
+    ],
+    "itinerary": [
+      {
+        "title": "Ngày 1: Hà Nội – Vịnh Lan Hạ",
+        "details": "11:30 Nhận phòng tại cảng, welcome drink. 12:30 Ăn trưa trên du thuyền. 15:00 Thăm làng chài Việt Hải. 17:00 Chèo kayak. 19:00 Tiệc tối và thưởng thức cocktail."
+      },
+      {
+        "title": "Ngày 2: Vịnh Lan Hạ – Hang Sáng Tối",
+        "details": "06:00 Tai Chi trên boong. 07:00 Buffet sáng. 08:30 Tham quan Hang Sáng Tối. 10:00 Trả phòng. 11:00 Về bến cảng."
+      }
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Junior Suite",
+        "image": "/images/cruises/indochine-room-junior.webp",
+        "size": "26m²",
+        "maxGuests": 2,
+        "price": 4125000,
+        "priceDisplay": "4,125,000",
+        "features": [
+          "Cửa sổ lớn view vịnh",
+          "Nội thất gỗ cao cấp",
+          "Minibar"
+        ]
+      },
+      {
+        "name": "Phòng Suite",
+        "image": "/images/cruises/indochine-room-suite.webp",
+        "size": "32m²",
+        "maxGuests": 2,
+        "price": 5500000,
+        "priceDisplay": "5,500,000",
+        "features": [
+          "Ban công riêng",
+          "Bồn tắm",
+          "Phòng khách nhỏ"
+        ]
+      },
+      {
+        "name": "Phòng Executive Suite",
+        "image": "/images/cruises/indochine-room-executive.webp",
+        "size": "40m²",
+        "maxGuests": 3,
+        "price": 7000000,
+        "priceDisplay": "7,000,000",
+        "features": [
+          "Ban công rộng",
+          "Jacuzzi",
+          "Phòng khách riêng",
+          "Butler service"
+        ]
+      },
+      {
+        "name": "Phòng President Suite",
+        "image": "/images/cruises/indochine-room-president.webp",
+        "size": "55m²",
+        "maxGuests": 4,
+        "price": 9500000,
+        "priceDisplay": "9,500,000",
+        "features": [
+          "2 phòng ngủ",
+          "Phòng khách lớn",
+          "Jacuzzi riêng",
+          "Ban công panorama",
+          "Butler service"
+        ]
+      }
+    ],
+    "operator": "Tập đoàn du lịch Hương Hải",
+    "route": "Vịnh Lan Hạ - Làng chài Việt Hải – Hang Sáng Tối"
+  },
+  {
+    "id": 3,
+    "slug": "le-theatre-cruises",
+    "name": "Du thuyền Le Theatre",
+    "image": "/images/cruises/le-theatre.jpg",
+    "gallery": [
+      "/images/cruises/le-theatre-1.jpg",
+      "/images/cruises/le-theatre-2.jpg",
+      "/images/cruises/le-theatre-3.jpg",
+      "/images/cruises/le-theatre-4.jpg",
+      "/images/cruises/le-theatre.jpg"
+    ],
+    "rating": 5,
+    "reviews": [
+      {
+        "author": "Thái Thùy Dương",
+        "content": "Mình vừa tham gia tour du thuyền 2 ngày 1 đêm vào đợt 30/4-1/5 và thực sự rất ưng ý! Đồ ăn ngon, hướng dẫn viên giỏi. Đặc biệt các bạn Mixivivu rất nhiệt tình tư vấn.",
+        "date": "08/05/2024",
+        "rating": 5
+      },
+      {
+        "author": "Lưu Hoài Linh",
+        "content": "Tàu đẹp phòng rộng, đồ ăn ngon, nhiều chỗ sống ảo đẹp, nhân viên Mixi Vivu tư vấn nhiệt tình.",
+        "date": "01/08/2024",
+        "rating": 5
+      },
+      {
+        "author": "Hoàng Gia Quân",
+        "content": "Cảnh đẹp, thời tiết thuận lợi, đi rất vui, du thuyền siêu tốt.",
+        "date": "01/08/2024",
+        "rating": 5
+      },
+      {
+        "author": "Tran Hung",
+        "content": "Đi du thuyền thích nhất phòng có ban công chill chill, vừa được ngắm cảnh vừa được thư giãn. Tuyệt vời!",
+        "date": "02/08/2024",
+        "rating": 5
+      },
+      {
+        "author": "Lê Thanh Tú",
+        "content": "Lần đầu trải nghiệm tour du thuyền được bên Mixivivu tư vấn chi tiết, hướng dẫn viên nhiệt tình.",
+        "date": "06/09/2024",
+        "rating": 5
+      }
+    ],
+    "location": "Vịnh Hạ Long",
+    "launchYear": 2019,
+    "hullType": "Tàu vỏ Kim loại",
+    "cabins": 21,
+    "stars": 4,
+    "amenities": [
+      "Phòng gia đình",
+      "Bao gồm tất cả các bữa ăn",
+      "Quầy bar",
+      "Lễ tân 24 giờ",
+      "Nhà hàng"
+    ],
+    "price": 3700000,
+    "priceDisplay": "3,700,000",
+    "description": "Du thuyền Le Theatre được thiết kế tinh tế với phong cách tối giản nhưng vẫn mang đậm phong cách hiện đại. Thiết kế nhẹ nhàng tinh tế của phòng ngủ với đầy đủ trang thiết bị hiện đại. Du thuyền còn mang đến nhiều hoạt động thể thao dưới nước.",
+    "highlights": [
+      "Thiết kế tối giản, tinh tế và hiện đại",
+      "Nhiều hoạt động: kayak, bơi lội, câu cá",
+      "Nhà hàng sang trọng với đầu bếp tài ba",
+      "Phòng ngủ đầy đủ trang thiết bị hiện đại"
+    ],
+    "itinerary": [
+      {
+        "title": "Ngày 1: Hà Nội – Vịnh Lan Hạ",
+        "details": "12:00 Check-in, welcome drink. 12:30 Ăn trưa. 14:30 Thăm Làng Việt Hải. 16:30 Chèo kayak khu vực Ao Ếch. 18:30 Tiệc tối. 20:30 Câu mực đêm."
+      },
+      {
+        "title": "Ngày 2: Hang Sáng Tối – Hà Nội",
+        "details": "06:30 Tai Chi. 07:00 Ăn sáng. 08:30 Tham quan Hang Sáng Tối. 10:00 Trả phòng, brunch. 11:30 Về bến."
+      }
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Junior Suite Ban Công",
+        "image": "/images/cruises/le-theatre-room-junior.jpg",
+        "size": "25m²",
+        "maxGuests": 2,
+        "price": 3700000,
+        "priceDisplay": "3,700,000",
+        "features": [
+          "Ban công riêng",
+          "Cửa sổ view vịnh",
+          "Minibar"
+        ]
+      },
+      {
+        "name": "Phòng Executive Suite",
+        "image": "/images/cruises/le-theatre-room-executive.jpg",
+        "size": "35m²",
+        "maxGuests": 2,
+        "price": 5200000,
+        "priceDisplay": "5,200,000",
+        "features": [
+          "Ban công riêng rộng",
+          "Bồn tắm",
+          "Phòng khách riêng"
+        ]
+      },
+      {
+        "name": "Phòng Suite Gia Đình",
+        "image": "/images/cruises/le-theatre-room-family.jpg",
+        "size": "42m²",
+        "maxGuests": 4,
+        "price": 7200000,
+        "priceDisplay": "7,200,000",
+        "features": [
+          "2 phòng ngủ",
+          "Ban công riêng",
+          "Phòng khách",
+          "Phù hợp gia đình"
+        ]
+      }
+    ],
+    "operator": "Công ty CPTM Du lịch HMT",
+    "route": "Vịnh Lan Hạ - Làng Việt Hải – Hang Sáng Tối – Khu vực Ao Ếch"
+  },
+  {
+    "id": 4,
+    "slug": "orchid-trendy-cruise",
+    "name": "Du thuyền Orchid Trendy",
+    "image": "/images/cruises/azalea.jpg",
+    "gallery": [
+      "/images/cruises/orchid-1.jpg",
+      "/images/cruises/orchid-2.webp",
+      "/images/cruises/azalea.jpg"
+    ],
+    "rating": 5,
+    "reviews": [
+      {
+        "author": "Le Phuong Thao",
+        "content": "Đồ ăn ok, nhân viên thân thiện.",
+        "date": "10/05/2024",
+        "rating": 5
+      },
+      {
+        "author": "Le Hoang Long",
+        "content": "Diện tích phòng khá rộng và thoải mái cho gia đình. Kayak được miễn phí trong giá du thuyền. Lịch trình nhẹ nhàng và đầy đủ.",
+        "date": "05/09/2024",
+        "rating": 5
+      },
+      {
+        "author": "Hoàng Tùng",
+        "content": "Phòng rộng, đẹp, đồ ăn ngon. Dịch vụ giải trí tốt. Must tryyyy!",
+        "date": "05/09/2024",
+        "rating": 5
+      },
+      {
+        "author": "Bùi Mậu",
+        "content": "Du thuyền đẹp, xứng với giá tiền. Đồ ăn ngon và nhân viên nhiệt tình, chu đáo.",
+        "date": "09/09/2024",
+        "rating": 5
+      }
+    ],
+    "location": "Vịnh Lan Hạ",
+    "launchYear": 2017,
+    "hullType": "Tàu vỏ Kim loại",
+    "cabins": 20,
+    "stars": 4,
+    "amenities": [
+      "Phòng gia đình",
+      "Bao gồm tất cả các bữa ăn",
+      "Giáp biển",
+      "Quầy bar",
+      "Wi-Fi miễn phí"
+    ],
+    "price": 4150000,
+    "priceDisplay": "4,150,000",
+    "description": "Du thuyền Orchid Trendy là một trong những du thuyền 5 sao sang trọng hiện đại và mới nhất trên vịnh Hạ Long. Cabin sang trọng rộng rãi với đầy đủ tiện nghi, tất cả các phòng đều có ban công riêng với tầm nhìn tuyệt đẹp ra Vịnh Hạ Long.",
+    "highlights": [
+      "Du thuyền sang trọng hiện đại trên vịnh Hạ Long",
+      "Tất cả phòng có ban công riêng, view tuyệt đẹp",
+      "Nhà hàng đẹp phù hợp hội thảo, hội nghị",
+      "Lý tưởng cho gia đình, cặp đôi, nhóm bạn bè"
+    ],
+    "itinerary": [
+      {
+        "title": "Ngày 1: Hà Nội – Vịnh Lan Hạ",
+        "details": "12:00 Check-in. 12:30 Ăn trưa. 14:00 Tham quan Hang Trung Trang. 16:00 Chèo kayak khu vực Ao Ếch. 18:30 Tiệc tối. 20:00 Câu mực đêm, xem phim."
+      },
+      {
+        "title": "Ngày 2: Vịnh Lan Hạ – Hà Nội",
+        "details": "06:30 Tai Chi. 07:00 Ăn sáng. 09:00 Bơi lội tại bãi tắm. 10:00 Trả phòng, brunch. 11:00 Về bến."
+      }
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe Ban Công",
+        "image": "/images/cruises/orchid-1.jpg",
+        "size": "26m²",
+        "maxGuests": 2,
+        "price": 4150000,
+        "priceDisplay": "4,150,000",
+        "features": [
+          "Ban công riêng",
+          "View vịnh",
+          "Minibar",
+          "Wi-Fi"
+        ]
+      },
+      {
+        "name": "Phòng Suite Gia Đình",
+        "image": "/images/cruises/orchid-2.webp",
+        "size": "40m²",
+        "maxGuests": 4,
+        "price": 6800000,
+        "priceDisplay": "6,800,000",
+        "features": [
+          "2 phòng ngủ",
+          "Ban công rộng",
+          "Phòng khách",
+          "Phù hợp gia đình"
+        ]
+      }
+    ],
+    "operator": "Tập đoàn Pelican",
+    "route": "Vịnh Lan Hạ - Hang Trung Trang – Khu vực Ao Ếch"
+  },
+  {
+    "id": 5,
+    "slug": "milalux-cruise",
+    "name": "Du thuyền Milalux",
+    "image": "/images/cruises/pelican.webp",
+    "gallery": [
+      "/images/cruises/pelican.webp"
+    ],
+    "rating": 5,
+    "reviews": [
+      {
+        "author": "Phạm Văn Hùng",
+        "content": "Du thuyền tốt, giá cả hợp lý cho chất lượng nhận được.",
+        "date": "15/07/2024",
+        "rating": 5
+      },
+      {
+        "author": "Trần Thị Mai",
+        "content": "Nhân viên phục vụ rất nhiệt tình và chu đáo.",
+        "date": "20/08/2024",
+        "rating": 5
+      }
+    ],
+    "location": "Vịnh Hạ Long",
+    "launchYear": 2012,
+    "hullType": "Tàu vỏ Kim loại",
+    "cabins": 20,
+    "stars": 3,
+    "amenities": [
+      "Phòng gia đình",
+      "Giáp biển",
+      "Quầy bar",
+      "Lễ tân 24 giờ",
+      "Nhà hàng"
+    ],
+    "price": 3200000,
+    "priceDisplay": "3,200,000",
+    "description": "Du thuyền Milalux mang đến trải nghiệm du ngoạn Vịnh Hạ Long với giá cả phải chăng nhưng vẫn đảm bảo chất lượng dịch vụ. Phòng nghỉ tiện nghi, đồ ăn ngon và nhân viên phục vụ tận tình.",
+    "highlights": [
+      "Giá cả phải chăng, phù hợp mọi đối tượng",
+      "Phòng nghỉ tiện nghi, view vịnh đẹp",
+      "Nhà hàng với menu phong phú",
+      "Nhân viên phục vụ tận tình"
+    ],
+    "itinerary": [
+      {
+        "title": "Ngày 1: Hà Nội – Vịnh Hạ Long",
+        "details": "12:00 Check-in. 12:30 Ăn trưa. 14:30 Tham quan hang động. 16:30 Tắm biển. 18:30 Tiệc BBQ."
+      },
+      {
+        "title": "Ngày 2: Vịnh Hạ Long – Hà Nội",
+        "details": "07:00 Ăn sáng. 09:00 Tham quan đảo. 10:30 Trả phòng. 11:30 Về bến."
+      }
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe",
+        "image": "/images/cruises/pelican.webp",
+        "size": "22m²",
+        "maxGuests": 2,
+        "price": 3200000,
+        "priceDisplay": "3,200,000",
+        "features": [
+          "Cửa sổ view vịnh",
+          "Điều hòa",
+          "Minibar"
+        ]
+      }
+    ],
+    "operator": "Công ty TNHH Milalux",
+    "route": "Vịnh Hạ Long - Hang Sửng Sốt - Đảo Titop"
+  },
+  {
+    "id": 6,
+    "slug": "scarlet-pearl-cruise",
+    "name": "Du thuyền Scarlet Pearl",
+    "image": "/images/cruises/scarlet-pearl.webp",
+    "gallery": [
+      "/images/cruises/scarlet-pearl.webp",
+      "/images/cruises/scarlet-pearl-2.webp",
+      "/images/cruises/scarlet-pearl-3.webp"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "author": "Lê Minh Anh",
+        "content": "Spa trên tàu tuyệt vời, dịch vụ 5 sao thực sự. View từ phòng rất đẹp.",
+        "date": "10/06/2024",
+        "rating": 5
+      },
+      {
+        "author": "Nguyễn Hải Đăng",
+        "content": "Du thuyền sang trọng, đẳng cấp. Kayak miễn phí rất thích.",
+        "date": "15/07/2024",
+        "rating": 5
+      },
+      {
+        "author": "Trần Thùy Linh",
+        "content": "Bể sục trên tàu chill phải biết! Đồ ăn ngon, nhân viên thân thiện.",
+        "date": "20/08/2024",
+        "rating": 5
+      }
+    ],
+    "location": "Vịnh Lan Hạ",
+    "launchYear": 2020,
+    "hullType": "Tàu vỏ Kim loại",
+    "cabins": 23,
+    "stars": 5,
+    "amenities": [
+      "Có bể sục",
+      "Bao gồm tất cả các bữa ăn",
+      "Quầy bar",
+      "Nhà hàng",
+      "Miễn phí kayaking",
+      "Trung tâm Spa & chăm sóc sức khỏe"
+    ],
+    "price": 5150000,
+    "priceDisplay": "5,150,000",
+    "description": "Scarlet Pearl là du thuyền 5 sao cao cấp nhất trên Vịnh Lan Hạ với dịch vụ spa đẳng cấp, bể sục ngoài trời và trung tâm chăm sóc sức khỏe. Mỗi cabin đều được trang bị tiện nghi hiện đại nhất.",
+    "highlights": [
+      "Du thuyền 5 sao cao cấp nhất Vịnh Lan Hạ",
+      "Trung tâm Spa & chăm sóc sức khỏe đẳng cấp",
+      "Bể sục ngoài trời với view vịnh tuyệt đẹp",
+      "Kayaking miễn phí cho tất cả khách"
+    ],
+    "itinerary": [
+      {
+        "title": "Ngày 1: Hà Nội – Vịnh Lan Hạ",
+        "details": "11:30 Check-in VIP. 12:00 Champagne welcome. 12:30 Fine dining lunch. 15:00 Spa & Wellness. 17:00 Kayaking. 19:00 Gala dinner."
+      },
+      {
+        "title": "Ngày 2: Vịnh Lan Hạ – Hà Nội",
+        "details": "06:00 Yoga trên boong. 07:00 Ăn sáng. 09:00 Tham quan làng chài. 10:30 Brunch. 11:30 Về bến."
+      }
+    ],
+    "rooms": [
+      {
+        "name": "Phòng Deluxe Ocean View",
+        "image": "/images/cruises/scarlet-pearl.webp",
+        "size": "30m²",
+        "maxGuests": 2,
+        "price": 5150000,
+        "priceDisplay": "5,150,000",
+        "features": [
+          "Ban công riêng",
+          "Bồn tắm",
+          "View vịnh 180°"
+        ]
+      },
+      {
+        "name": "Phòng Premium Suite",
+        "image": "/images/cruises/scarlet-pearl-2.webp",
+        "size": "42m²",
+        "maxGuests": 3,
+        "price": 7500000,
+        "priceDisplay": "7,500,000",
+        "features": [
+          "Ban công rộng",
+          "Jacuzzi riêng",
+          "Phòng khách",
+          "Butler service"
+        ]
+      }
+    ],
+    "operator": "Scarlet Pearl Cruises JSC",
+    "route": "Vịnh Lan Hạ - Làng chài Cửa Vạn - Đảo Cát Bà"
+  }
+]
