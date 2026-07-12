@@ -2,6 +2,11 @@ import "server-only";
 import { prisma } from "@/lib/db";
 import { Cruise, Hotel, BlogPost, Booking, Contact, Review, Room } from "@/types";
 
+type BookingWriteData = Omit<Booking, "id" | "createdAt"> & {
+  customerId?: string | null;
+  accessTokenHash: string;
+};
+
 // ---------------------------------------------------------------------------
 // Read functions (async, Prisma-backed)
 // ---------------------------------------------------------------------------
@@ -91,6 +96,28 @@ export async function readBlogById(id: number): Promise<BlogPost | null> {
 export async function readBookingById(id: number): Promise<Booking | null> {
   const row = await prisma.booking.findUnique({ where: { id } });
   return row ? mapBooking(row) : null;
+}
+
+export async function readBookingForAccess(
+  id: number,
+  accessTokenHash: string | null,
+  customerId: string | null
+): Promise<Booking | null> {
+  if (accessTokenHash) {
+    const row = await prisma.booking.findFirst({
+      where: { id, accessTokenHash },
+    });
+    if (row) return mapBooking(row);
+  }
+
+  if (customerId) {
+    const row = await prisma.booking.findFirst({
+      where: { id, customerId },
+    });
+    if (row) return mapBooking(row);
+  }
+
+  return null;
 }
 
 export async function readContactById(id: number): Promise<Contact | null> {
@@ -386,7 +413,7 @@ export async function deleteBlog(id: number): Promise<void> {
   await prisma.blogPost.delete({ where: { id } });
 }
 
-export async function writeBooking(data: Omit<Booking, "id" | "createdAt">): Promise<Booking> {
+export async function writeBooking(data: BookingWriteData): Promise<Booking> {
   const row = await prisma.booking.create({
     data: {
       type: data.type,
@@ -394,6 +421,8 @@ export async function writeBooking(data: Omit<Booking, "id" | "createdAt">): Pro
       serviceName: data.serviceName,
       serviceSlug: data.serviceSlug,
       roomName: data.roomName,
+      customerId: data.customerId ?? null,
+      accessTokenHash: data.accessTokenHash,
       customerName: data.customerName,
       customerEmail: data.customerEmail,
       customerPhone: data.customerPhone,

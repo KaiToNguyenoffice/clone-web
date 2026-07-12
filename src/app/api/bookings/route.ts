@@ -1,10 +1,13 @@
 import { NextResponse } from "next/server";
+import { getServerSession } from "next-auth";
+import { authOptions } from "@/auth/authOptions";
 import { writeBooking } from "@/lib/data";
 import { sendBookingConfirmation } from "@/lib/email";
 import { rateLimit, getClientIp } from "@/lib/rate-limit";
 import { requireSameOrigin } from "@/lib/csrf";
 import { bookingSchema, sanitizeObject } from "@/lib/validations";
 import { MSG } from "@/lib/messages";
+import { createBookingAccessToken, hashBookingAccessToken } from "@/lib/booking-access";
 
 
 export async function POST(request: Request) {
@@ -30,9 +33,13 @@ export async function POST(request: Request) {
       );
     }
     const data = sanitizeObject(parsed.data);
+    const session = await getServerSession(authOptions);
+    const accessToken = createBookingAccessToken();
 
     const newBooking = await writeBooking({
       ...data,
+      customerId: session?.user?.id ?? null,
+      accessTokenHash: hashBookingAccessToken(accessToken),
       status: "pending",
       paymentMethod: "",
       paymentStatus: "unpaid",
@@ -54,7 +61,7 @@ export async function POST(request: Request) {
       bookingId: newBooking.id,
     });
 
-    return NextResponse.json(newBooking, { status: 201 });
+    return NextResponse.json({ ...newBooking, accessToken }, { status: 201 });
   } catch (error) {
     console.error("Failed to create booking:", error);
     return NextResponse.json(

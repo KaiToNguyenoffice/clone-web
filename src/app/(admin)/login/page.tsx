@@ -125,20 +125,6 @@ return (
             </Button>
           </form>
 
-          {/* Demo credentials */}
-          <div className="mt-6 pt-6 border-t border-gray-200">
-            <p className="text-xs text-muted-foreground mb-3">
-              Tài khoản mặc định cho demo:
-            </p>
-            <div className="bg-gray-50 rounded p-3 space-y-1 text-xs">
-              <p>
-                <span className="font-medium">Email:</span> admin@example.com
-              </p>
-              <p>
-                <span className="font-medium">Mật khẩu:</span> admin123
-              </p>
-            </div>
-          </div>
         </div>
 
         {/* Footer */}

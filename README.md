@@ -18,6 +18,7 @@ npm install
 cp .env.example .env
 # Edit .env — at minimum fill DATABASE_URL and NEXTAUTH_SECRET.
 # Generate NEXTAUTH_SECRET with: openssl rand -hex 32
+# Before npm run seed, set ADMIN_EMAIL and ADMIN_PASSWORD in .env.
 
 # 3. Run Prisma migrations and generate the client
 npx prisma migrate dev
@@ -30,7 +31,7 @@ npm run seed
 npm run dev
 ```
 
-The app serves at <http://localhost:3000>. Admin lives at `/admin` and requires a user with `role = "admin"` (the seed creates one; check `prisma/seed.ts` for credentials).
+The app serves at <http://localhost:3000>. Admin lives at `/admin` and requires a user with `role = "admin"` (the seed creates one from ADMIN_EMAIL and ADMIN_PASSWORD; credentials are never hardcoded).
 
 ## Scripts
 
@@ -51,6 +52,7 @@ The app serves at <http://localhost:3000>. Admin lives at `/admin` and requires 
 See [`.env.example`](./.env.example) for the full list with inline docs. Summary:
 
 - **Required:** `DATABASE_URL`, `NEXTAUTH_SECRET`
+- **Seed-only:** ADMIN_EMAIL, ADMIN_PASSWORD (required by npm run seed)
 - **Recommended:** `NEXTAUTH_URL`, `NEXT_PUBLIC_SITE_URL`
 - **Optional (has sane fallbacks):** `SMTP_*` (falls back to console-logging emails in dev), `APP_ALLOWED_ORIGINS`, `PAYMENT_WEBHOOK_SECRET`
 

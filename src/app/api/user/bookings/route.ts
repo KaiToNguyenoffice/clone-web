@@ -1,22 +1,29 @@
 import { NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/auth/authOptions";
-import { readBookingById, readBookingsByEmail } from "@/lib/data";
+import { readBookingForAccess, readBookingsByEmail } from "@/lib/data";
+import { hashBookingAccessToken } from "@/lib/booking-access";
 import { MSG } from "@/lib/messages";
 
 export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get("id");
+    const accessToken = searchParams.get("token");
+    const session = await getServerSession(authOptions);
 
-    // Public: fetch single booking by ID (for payment page).
+    // Guest fetch requires the opaque access token; authenticated users may fetch their own booking.
     // Indexed PK lookup via findUnique — avoids scanning the whole booking table.
     if (id) {
       const numericId = Number.parseInt(id, 10);
       if (!Number.isFinite(numericId) || numericId < 1) {
         return NextResponse.json({ error: MSG.INVALID_ID }, { status: 400 });
       }
-      const booking = await readBookingById(numericId);
+      const booking = await readBookingForAccess(
+        numericId,
+        accessToken ? hashBookingAccessToken(accessToken) : null,
+        session?.user?.id ?? null,
+      );
       if (!booking) {
         return NextResponse.json(
           { error: MSG.BOOKING_NOT_FOUND },
@@ -29,7 +36,6 @@ export async function GET(request: Request) {
     // Authenticated: fetch user's bookings. Filter + sort happen in the DB
     // (where customerEmail = ?, order by createdAt desc) rather than loading
     // the full table and filtering in JS.
-    const session = await getServerSession(authOptions);
     if (!session?.user?.email) {
       return NextResponse.json({ error: MSG.UNAUTHORIZED }, { status: 401 });
     }

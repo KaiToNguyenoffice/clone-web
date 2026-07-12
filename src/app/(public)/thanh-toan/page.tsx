@@ -29,6 +29,8 @@ function PaymentContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const bookingId = searchParams.get("bookingId");
+  const accessToken = searchParams.get("token");
+  const tokenQuery = accessToken ? `&token=${encodeURIComponent(accessToken)}` : "";
 
   const [booking, setBooking] = useState<Booking | null>(null);
   const [loading, setLoading] = useState(true);
@@ -42,7 +44,7 @@ function PaymentContent() {
 
   useEffect(() => {
     if (!bookingId) { setError("Khong tim thay ma dat phong"); setLoading(false); return; }
-    fetch(`/api/user/bookings?id=${bookingId}`)
+    fetch(`/api/user/bookings?id=${bookingId}${tokenQuery}`)
       .then((res) => res.json())
       .then((data) => {
         if (data.error) { setError(data.error); }
@@ -50,7 +52,7 @@ function PaymentContent() {
       })
       .catch(() => setError("Loi khi tai thong tin"))
       .finally(() => setLoading(false));
-  }, [bookingId]);
+  }, [bookingId, tokenQuery]);
 
   const handleSelectMethod = async (method: string) => {
     if (method === "cash") {
@@ -64,7 +66,7 @@ function PaymentContent() {
       const res = await fetch("/api/payments/create", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ bookingId: Number(bookingId), method }),
+        body: JSON.stringify({ bookingId: Number(bookingId), method, accessToken }),
       });
       const data = await res.json();
       if (!res.ok) { setError(data.error); return; }
@@ -84,7 +86,7 @@ function PaymentContent() {
       const res = await fetch("/api/payments/verify", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ bookingId: Number(bookingId), paymentRef: paymentInfo.paymentRef }),
+        body: JSON.stringify({ bookingId: Number(bookingId), paymentRef: paymentInfo.paymentRef, accessToken }),
       });
       const data = await res.json();
       if (!res.ok) { setError(data.error); return; }
@@ -134,7 +136,7 @@ function PaymentContent() {
           <h1 className="text-2xl font-bold text-gray-900 mb-2">Thanh toán thành công!</h1>
           <p className="text-muted-foreground mb-6">Đơn đặt phòng #{bookingId} đã được xác nhận.</p>
           <div className="flex gap-3 justify-center">
-            <Link href={`/dat-phong/xac-nhan?id=${bookingId}`}>
+            <Link href={`/dat-phong/xac-nhan?id=${bookingId}${tokenQuery}`}>
               <Button variant="outline" className="bg-transparent">Xem đơn đặt phòng</Button>
             </Link>
             <Link href="/">
@@ -159,7 +161,7 @@ function PaymentContent() {
             Chúng tôi sẽ xác nhận trong 1-2 giờ làm việc sau khi đối chiếu sao kê ngân hàng. Bạn sẽ nhận email xác nhận khi đơn được kích hoạt.
           </p>
           <div className="flex gap-3 justify-center">
-            <Link href={`/dat-phong/xac-nhan?id=${bookingId}`}>
+            <Link href={`/dat-phong/xac-nhan?id=${bookingId}${tokenQuery}`}>
               <Button variant="outline" className="bg-transparent">Xem đơn đặt phòng</Button>
             </Link>
             <Link href="/">
@@ -245,7 +247,7 @@ function PaymentContent() {
               Đơn đặt phòng đã được ghi nhận. Bạn sẽ thanh toán trực tiếp khi check-in.
             </p>
             <div className="flex gap-3 justify-center">
-              <Link href={`/dat-phong/xac-nhan?id=${bookingId}`}>
+              <Link href={`/dat-phong/xac-nhan?id=${bookingId}${tokenQuery}`}>
                 <Button className="bg-teal-600 hover:bg-teal-700 text-white">Xem đơn đặt phòng</Button>
               </Link>
             </div>
@@ -337,7 +339,7 @@ function PaymentContent() {
                 Chọn phương thức khác
               </button>
             ) : (
-              <Link href={`/dat-phong/xac-nhan?id=${bookingId}`} className="text-sm text-muted-foreground hover:text-teal-600 underline">
+              <Link href={`/dat-phong/xac-nhan?id=${bookingId}${tokenQuery}`} className="text-sm text-muted-foreground hover:text-teal-600 underline">
                 Quay lại đơn đặt phòng
               </Link>
             )}

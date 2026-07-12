@@ -46,6 +46,8 @@ export default function BookingConfirmationPage() {
 function BookingConfirmationContent() {
   const searchParams = useSearchParams();
   const bookingId = searchParams.get("id");
+  const accessToken = searchParams.get("token");
+  const tokenQuery = accessToken ? `&token=${encodeURIComponent(accessToken)}` : "";
 
   const [booking, setBooking] = useState<Booking | null>(null);
   const [loading, setLoading] = useState(true);
@@ -58,7 +60,7 @@ function BookingConfirmationContent() {
       return;
     }
 
-    fetch(`/api/user/bookings?id=${bookingId}`)
+    fetch(`/api/user/bookings?id=${bookingId}${tokenQuery}`)
       .then((res) => {
         if (!res.ok) throw new Error();
         return res.json();
@@ -68,7 +70,7 @@ function BookingConfirmationContent() {
       })
       .catch(() => setError("Lỗi khi tải thông tin đặt phòng"))
       .finally(() => setLoading(false));
-  }, [bookingId]);
+  }, [bookingId, tokenQuery]);
 
   if (loading) {
     return (
@@ -218,7 +220,7 @@ function BookingConfirmationContent() {
             </div>
           ) : booking.paymentStatus === "pending" ? (
             <div className="mx-6 mb-4">
-              <Link href={`/thanh-toan?bookingId=${booking.id}`}>
+              <Link href={`/thanh-toan?bookingId=${booking.id}${tokenQuery}`}>
                 <Button className="w-full bg-amber-500 hover:bg-amber-600 text-white">
                   <Clock size={16} className="mr-2" />
                   Tiếp tục thanh toán
@@ -227,7 +229,7 @@ function BookingConfirmationContent() {
             </div>
           ) : (
             <div className="mx-6 mb-4">
-              <Link href={`/thanh-toan?bookingId=${booking.id}`}>
+              <Link href={`/thanh-toan?bookingId=${booking.id}${tokenQuery}`}>
                 <Button className="w-full bg-teal-600 hover:bg-teal-700 text-white">
                   <CreditCard size={16} className="mr-2" />
                   Thanh toán ngay

@@ -108,12 +108,15 @@ export default function BookingModal({
       }
 
       const booking = await res.json();
+      if (typeof booking.accessToken !== "string") {
+        throw new Error("Booking access token missing");
+      }
       setSuccess(true);
 
       setTimeout(() => {
         handleClose(false);
         router.push(
-          `/dat-phong/xac-nhan?id=${booking.id}`
+          `/dat-phong/xac-nhan?id=${booking.id}&token=${encodeURIComponent(booking.accessToken)}`
         );
       }, 1500);
     } catch (err) {

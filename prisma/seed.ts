@@ -25,17 +25,29 @@ async function main() {
   console.log("Seeding database...");
 
   // --- Admin user ---
-  const adminExists = await prisma.user.findUnique({ where: { email: "admin@example.com" } });
+  const adminEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase();
+  const adminPassword = process.env.ADMIN_PASSWORD;
+  if (!adminEmail || !adminPassword) {
+    throw new Error("ADMIN_EMAIL and ADMIN_PASSWORD are required before seeding.");
+  }
+  if (adminPassword.length < 12) {
+    throw new Error("ADMIN_PASSWORD must be at least 12 characters long.");
+  }
+  if (adminPassword.toLowerCase().includes("replace-with")) {
+    throw new Error("ADMIN_PASSWORD must be replaced with a real secret before seeding.");
+  }
+
+  const adminExists = await prisma.user.findUnique({ where: { email: adminEmail } });
   if (!adminExists) {
     await prisma.user.create({
       data: {
-        email: "admin@example.com",
-        password: hashPassword("admin123"),
+        email: adminEmail,
+        password: hashPassword(adminPassword),
         name: "Admin",
         role: "admin",
       },
     });
-    console.log("  Created admin user (admin@example.com / admin123)");
+    console.log(`  Created admin user (${adminEmail})`);
   } else {
     console.log("  Admin user already exists, skipping");
   }

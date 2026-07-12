@@ -144,6 +144,7 @@ model Booking {
   roomName        String
   customerId      String?
   customer        User?     @relation(fields: [customerId], references: [id], onDelete: SetNull)
+  accessTokenHash String    @default("")
   customerName    String
   customerEmail   String
   customerPhone   String
@@ -161,6 +162,8 @@ model Booking {
   paidAt          DateTime?
   createdAt       DateTime  @default(now())
   updatedAt       DateTime  @updatedAt
+
+  @@index([accessTokenHash])
 }
 
 // Contact Form Submissions

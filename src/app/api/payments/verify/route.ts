@@ -6,6 +6,7 @@ import { requireSameOrigin } from "@/lib/csrf";
 import { sendStatusChangeNotification } from "@/lib/email";
 import { MSG, paymentClaimNote } from "@/lib/messages";
 import { z } from "zod";
+import { hashBookingAccessToken } from "@/lib/booking-access";
 
 /**
  * Two legitimate callers for this endpoint:
@@ -29,6 +30,7 @@ import { z } from "zod";
 const verifySchema = z.object({
   bookingId: z.number().int().min(1),
   paymentRef: z.string().min(1),
+  accessToken: z.string().min(32).max(200).optional(),
 });
 
 /**
@@ -87,9 +89,19 @@ export async function POST(request: Request) {
         { status: 400 }
       );
     }
-    const { bookingId, paymentRef } = parsed.data;
+    const { bookingId, paymentRef, accessToken } = parsed.data;
 
-    const booking = await prisma.booking.findUnique({ where: { id: bookingId } });
+    const booking = isGatewayCallback
+      ? await prisma.booking.findUnique({ where: { id: bookingId } })
+      : accessToken
+        ? await prisma.booking.findFirst({
+            where: {
+              id: bookingId,
+              paymentRef,
+              accessTokenHash: hashBookingAccessToken(accessToken),
+            },
+          })
+        : null;
     if (!booking || booking.paymentRef !== paymentRef) {
       return NextResponse.json(
         { error: MSG.PAYMENT_INFO_INVALID },

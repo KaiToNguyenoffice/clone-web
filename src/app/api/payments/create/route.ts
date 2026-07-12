@@ -4,11 +4,13 @@ import { prisma } from "@/lib/db";
 import { rateLimit, getClientIp } from "@/lib/rate-limit";
 import { requireSameOrigin } from "@/lib/csrf";
 import { MSG } from "@/lib/messages";
+import { hashBookingAccessToken } from "@/lib/booking-access";
 import { z } from "zod";
 
 const paymentSchema = z.object({
   bookingId: z.number().int().min(1),
   method: z.enum(["bank_transfer", "momo", "vnpay"]),
+  accessToken: z.string().min(32).max(200),
 });
 
 export async function POST(request: Request) {
@@ -34,9 +36,9 @@ export async function POST(request: Request) {
       );
     }
 
-    const { bookingId, method } = parsed.data;
+    const { bookingId, method, accessToken } = parsed.data;
 
-    const booking = await prisma.booking.findUnique({ where: { id: bookingId } });
+    const booking = await prisma.booking.findFirst({ where: { id: bookingId, accessTokenHash: hashBookingAccessToken(accessToken) } });
     if (!booking) {
       return NextResponse.json({ error: MSG.BOOKING_NOT_FOUND }, { status: 404 });
     }
